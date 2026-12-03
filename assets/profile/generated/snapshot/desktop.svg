@@ -95,11 +95,11 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="127.39" height="10" fill="#7355dd" />
-    <rect x="537.39" y="58" width="56.70" height="10" fill="#3572A5" />
-    <rect x="594.09" y="58" width="44.64" height="10" fill="#012456" />
-    <rect x="638.73" y="58" width="28.58" height="10" fill="#b07219" />
-    <rect x="667.31" y="58" width="16.97" height="10" fill="#f1e05a" />
+        <rect x="410.00" y="58" width="127.32" height="10" fill="#7355dd" />
+    <rect x="537.32" y="58" width="56.85" height="10" fill="#3572A5" />
+    <rect x="594.17" y="58" width="44.61" height="10" fill="#012456" />
+    <rect x="638.78" y="58" width="28.57" height="10" fill="#b07219" />
+    <rect x="667.35" y="58" width="16.96" height="10" fill="#f1e05a" />
     </g>
 
     
