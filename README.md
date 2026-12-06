@@ -10,22 +10,23 @@
 ## Building now
 
 <!-- building_now:start -->
-*Nothing is actively being built in public right now.*
+- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — Windhawk mod for preserving Windows 11 notification-area icon order while allowing user-controlled reordering.<br>
+  <sub><blockquote>Updated <relative-time datetime="2026-12-06T15:34:19Z">Dec 6, 2026</relative-time> · <a href="https://github.com/Yusseter?tab=repositories&amp;language=c%2B%2B"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile/generated/languages/light/mobile/cpp.svg"><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/generated/languages/dark/mobile/cpp.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile/generated/languages/light/desktop/cpp.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/generated/languages/dark/desktop/cpp.svg"><img src="./assets/profile/generated/languages/dark/desktop/cpp.svg" alt="" height="20" align="texttop"></picture>C++</a></blockquote></sub>
 <!-- building_now:end -->
 
 ## Recent commits
 
 <!-- recent_commits:start -->
+- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Align repository configuration and add a test runner](https://github.com/Yusseter/tray-order-lock/commit/ce5aa4f0bc064b87033f7e9519f55654d681ffe3)<br>
+  <sub><blockquote>Committed <relative-time datetime="2026-12-06T15:34:19Z">Dec 6, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;ce5aa4f](https://github.com/Yusseter/tray-order-lock/commit/ce5aa4f0bc064b87033f7e9519f55654d681ffe3)</blockquote></sub>
+- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Bound diagnostic logs and document them](https://github.com/Yusseter/tray-order-lock/commit/3e6fe03ffa4cfde2b36ca490f5856ca0457538ff)<br>
+  <sub><blockquote>Committed <relative-time datetime="2026-12-06T15:34:19Z">Dec 6, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;3e6fe03](https://github.com/Yusseter/tray-order-lock/commit/3e6fe03ffa4cfde2b36ca490f5856ca0457538ff)</blockquote></sub>
+- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Keep tray positions across artwork and UID churn](https://github.com/Yusseter/tray-order-lock/commit/97d94ac8b05383bc0e15704e261d26720953df33)<br>
+  <sub><blockquote>Committed <relative-time datetime="2026-12-06T15:25:28Z">Dec 6, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;97d94ac](https://github.com/Yusseter/tray-order-lock/commit/97d94ac8b05383bc0e15704e261d26720953df33)</blockquote></sub>
+- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Match packaged tray icons across artwork changes](https://github.com/Yusseter/tray-order-lock/commit/d51996607b2a32a931bb3f96b11499f9ab16c9cc)<br>
+  <sub><blockquote>Committed <relative-time datetime="2026-12-06T15:08:13Z">Dec 6, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;d519966](https://github.com/Yusseter/tray-order-lock/commit/d51996607b2a32a931bb3f96b11499f9ab16c9cc)</blockquote></sub>
 - [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream 765f3989d with third western map expansion](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/8870f57e7412cb1c11bfee72599dd0d94781b7be)<br>
   <sub><blockquote>Committed <relative-time datetime="2026-12-03T23:36:47Z">Dec 3, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;8870f57](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/8870f57e7412cb1c11bfee72599dd0d94781b7be)</blockquote></sub>
-- [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream d587f34db with native map and trade adaptations](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/83a2846917697bdfea39a54c1bca2b41bbe8200c)<br>
-  <sub><blockquote>Committed <relative-time datetime="2026-11-28T13:52:34Z">Nov 28, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;83a2846](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/83a2846917697bdfea39a54c1bca2b41bbe8200c)</blockquote></sub>
-- [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream d3f1ce152 with western map additions](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/a6f7d311d50e769efe40f07ed09dc17ed7c09edc)<br>
-  <sub><blockquote>Committed <relative-time datetime="2026-11-23T23:31:46Z">Nov 23, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;a6f7d31](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/a6f7d311d50e769efe40f07ed09dc17ed7c09edc)</blockquote></sub>
-- [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream compatibility and government history updates](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/9680f752021a9e8d5c5d118916aacc54dfab4062)<br>
-  <sub><blockquote>Committed <relative-time datetime="2026-11-21T10:47:13Z">Nov 21, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;9680f75](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/9680f752021a9e8d5c5d118916aacc54dfab4062)</blockquote></sub>
-- [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream 1.21 trade and history updates](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/e35aa5cfa01fbaf38a2c48257c67327931336b84)<br>
-  <sub><blockquote>Committed <relative-time datetime="2026-11-20T17:53:25Z">Nov 20, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;e35aa5c](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/e35aa5cfa01fbaf38a2c48257c67327931336b84)</blockquote></sub>
 <!-- recent_commits:end -->
 
 ## Recent releases

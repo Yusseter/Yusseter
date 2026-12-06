@@ -95,27 +95,27 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="127.28" height="10" fill="#7355dd" />
-    <rect x="537.28" y="58" width="56.83" height="10" fill="#3572A5" />
-    <rect x="594.12" y="58" width="44.60" height="10" fill="#012456" />
-    <rect x="638.71" y="58" width="28.56" height="10" fill="#b07219" />
-    <rect x="667.27" y="58" width="16.95" height="10" fill="#f1e05a" />
+        <rect x="410.00" y="58" width="124.01" height="10" fill="#7355dd" />
+    <rect x="534.01" y="58" width="58.46" height="10" fill="#3572A5" />
+    <rect x="592.47" y="58" width="43.46" height="10" fill="#012456" />
+    <rect x="635.93" y="58" width="27.82" height="10" fill="#b07219" />
+    <rect x="663.76" y="58" width="19.62" height="10" fill="#f34b7d" />
     </g>
 
     
     <circle cx="416" cy="84" r="4" fill="#7355dd" />
     <text class="primary" x="428" y="88">C#</text>
-    <text class="secondary" x="740" y="88" text-anchor="end">38.6%</text>
+    <text class="secondary" x="740" y="88" text-anchor="end">37.6%</text>
     <circle cx="416" cy="106" r="4" fill="#3572A5" />
     <text class="primary" x="428" y="110">Python</text>
-    <text class="secondary" x="740" y="110" text-anchor="end">17.2%</text>
+    <text class="secondary" x="740" y="110" text-anchor="end">17.7%</text>
     <circle cx="416" cy="128" r="4" fill="#012456" />
     <text class="primary" x="428" y="132">PowerShell</text>
-    <text class="secondary" x="740" y="132" text-anchor="end">13.5%</text>
+    <text class="secondary" x="740" y="132" text-anchor="end">13.2%</text>
     <circle cx="416" cy="150" r="4" fill="#b07219" />
     <text class="primary" x="428" y="154">Java</text>
-    <text class="secondary" x="740" y="154" text-anchor="end">8.7%</text>
-    <circle cx="416" cy="172" r="4" fill="#f1e05a" />
-    <text class="primary" x="428" y="176">JavaScript</text>
-    <text class="secondary" x="740" y="176" text-anchor="end">5.1%</text>
+    <text class="secondary" x="740" y="154" text-anchor="end">8.4%</text>
+    <circle cx="416" cy="172" r="4" fill="#f34b7d" />
+    <text class="primary" x="428" y="176">C++</text>
+    <text class="secondary" x="740" y="176" text-anchor="end">5.9%</text>
 </svg>
