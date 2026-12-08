@@ -22,10 +22,10 @@
     <rect class="track" x="0" y="0" width="330" height="10" rx="5" />
 
     <g clip-path="url(#bar-clip)">
-        <rect x="0.00" y="0" width="124.01" height="10" fill="#7355dd" />
-        <rect x="124.01" y="0" width="58.46" height="10" fill="#3572a5" />
-        <rect x="182.47" y="0" width="43.46" height="10" fill="#012456" />
-        <rect x="225.93" y="0" width="27.82" height="10" fill="#b07219" />
-        <rect x="253.76" y="0" width="19.62" height="10" fill="#f34b7d" />
+        <rect x="0.00" y="0" width="123.97" height="10" fill="#7355dd" />
+        <rect x="123.97" y="0" width="58.53" height="10" fill="#3572a5" />
+        <rect x="182.51" y="0" width="43.45" height="10" fill="#012456" />
+        <rect x="225.96" y="0" width="27.82" height="10" fill="#b07219" />
+        <rect x="253.78" y="0" width="19.61" height="10" fill="#f34b7d" />
     </g>
 </svg>

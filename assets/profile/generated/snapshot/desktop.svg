@@ -83,7 +83,7 @@
         <text class="secondary" x="0" y="30" text-anchor="middle">Total stars</text>
     </g>
     <g transform="translate(275 115)">
-        <text class="value" x="0" y="0" text-anchor="middle">40</text>
+        <text class="value" x="0" y="0" text-anchor="middle">43</text>
         <text class="secondary" x="0" y="30" text-anchor="middle">Total releases</text>
     </g>
 
@@ -95,11 +95,11 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="124.01" height="10" fill="#7355dd" />
-    <rect x="534.01" y="58" width="58.46" height="10" fill="#3572A5" />
-    <rect x="592.47" y="58" width="43.46" height="10" fill="#012456" />
-    <rect x="635.93" y="58" width="27.82" height="10" fill="#b07219" />
-    <rect x="663.76" y="58" width="19.62" height="10" fill="#f34b7d" />
+        <rect x="410.00" y="58" width="123.97" height="10" fill="#7355dd" />
+    <rect x="533.97" y="58" width="58.53" height="10" fill="#3572A5" />
+    <rect x="592.51" y="58" width="43.45" height="10" fill="#012456" />
+    <rect x="635.96" y="58" width="27.82" height="10" fill="#b07219" />
+    <rect x="663.78" y="58" width="19.61" height="10" fill="#f34b7d" />
     </g>
 
     
