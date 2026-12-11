@@ -83,7 +83,7 @@
         <text class="secondary" x="0" y="30" text-anchor="middle">Total stars</text>
     </g>
     <g transform="translate(275 115)">
-        <text class="value" x="0" y="0" text-anchor="middle">47</text>
+        <text class="value" x="0" y="0" text-anchor="middle">48</text>
         <text class="secondary" x="0" y="30" text-anchor="middle">Total releases</text>
     </g>
 
@@ -95,11 +95,11 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="125.37" height="10" fill="#7355dd" />
-    <rect x="535.37" y="58" width="58.34" height="10" fill="#3572A5" />
-    <rect x="593.72" y="58" width="43.17" height="10" fill="#012456" />
-    <rect x="636.89" y="58" width="27.50" height="10" fill="#b07219" />
-    <rect x="664.39" y="58" width="19.39" height="10" fill="#f34b7d" />
+        <rect x="410.00" y="58" width="125.26" height="10" fill="#7355dd" />
+    <rect x="535.26" y="58" width="58.59" height="10" fill="#3572A5" />
+    <rect x="593.85" y="58" width="43.13" height="10" fill="#012456" />
+    <rect x="636.98" y="58" width="27.48" height="10" fill="#b07219" />
+    <rect x="664.46" y="58" width="19.37" height="10" fill="#f34b7d" />
     </g>
 
     
@@ -108,7 +108,7 @@
     <text class="secondary" x="740" y="88" text-anchor="end">38.0%</text>
     <circle cx="416" cy="106" r="4" fill="#3572A5" />
     <text class="primary" x="428" y="110">Python</text>
-    <text class="secondary" x="740" y="110" text-anchor="end">17.7%</text>
+    <text class="secondary" x="740" y="110" text-anchor="end">17.8%</text>
     <circle cx="416" cy="128" r="4" fill="#012456" />
     <text class="primary" x="428" y="132">PowerShell</text>
     <text class="secondary" x="740" y="132" text-anchor="end">13.1%</text>
