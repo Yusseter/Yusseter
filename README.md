@@ -10,8 +10,7 @@
 ## Building now
 
 <!-- building_now:start -->
-- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — Windhawk mod for preserving Windows 11 notification-area icon order while allowing user-controlled reordering.<br>
-  <sub><blockquote>Updated <relative-time datetime="2026-12-06T15:34:19Z">Dec 6, 2026</relative-time> · <a href="https://github.com/Yusseter?tab=repositories&amp;language=c%2B%2B"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile/generated/languages/light/mobile/cpp.svg"><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/generated/languages/dark/mobile/cpp.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile/generated/languages/light/desktop/cpp.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/generated/languages/dark/desktop/cpp.svg"><img src="./assets/profile/generated/languages/dark/desktop/cpp.svg" alt="" height="20" align="texttop"></picture>C++</a></blockquote></sub>
+*Nothing is actively being built in public right now.*
 <!-- building_now:end -->
 
 ## Recent commits
