@@ -17,6 +17,8 @@
 ## Recent commits
 
 <!-- recent_commits:start -->
+- [**MoreBookmarks-Vanillafied**](https://github.com/Yusseter/MoreBookmarks-Vanillafied) — [Merge upstream 393fbdc84 with fourth map expansion](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/622c8bc60889782238d4626e59c1b0c803636a0c)<br>
+  <sub><blockquote>Committed <relative-time datetime="2026-12-22T05:21:58Z">Dec 22, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;622c8bc](https://github.com/Yusseter/MoreBookmarks-Vanillafied/commit/622c8bc60889782238d4626e59c1b0c803636a0c)</blockquote></sub>
 - [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Add a demo of an icon moved back to its learned place](https://github.com/Yusseter/tray-order-lock/commit/7f67077f11ff42dedfe92efbbd05010dbe441bf1)<br>
   <sub><blockquote>Committed <relative-time datetime="2026-12-20T15:16:24Z">Dec 20, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;7f67077](https://github.com/Yusseter/tray-order-lock/commit/7f67077f11ff42dedfe92efbbd05010dbe441bf1)</blockquote></sub>
 - [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Prepare Tray Order Lock 0.4.2](https://github.com/Yusseter/tray-order-lock/commit/6cd4ce4f6cc1b21ba2de46ad5ed3fe892f67ff45)<br>
@@ -25,8 +27,6 @@
   <sub><blockquote>Committed <relative-time datetime="2026-12-20T13:32:02Z">Dec 20, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;fecaf72](https://github.com/Yusseter/tray-order-lock/commit/fecaf72bab5c85e078d291e6a67a0f5552db8bd5)</blockquote></sub>
 - [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Prepare Tray Order Lock 0.4.1](https://github.com/Yusseter/tray-order-lock/commit/7592654e40ffeac1e8eb01768e8d86565ea0f5d7)<br>
   <sub><blockquote>Committed <relative-time datetime="2026-12-15T13:09:46Z">Dec 15, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;7592654](https://github.com/Yusseter/tray-order-lock/commit/7592654e40ffeac1e8eb01768e8d86565ea0f5d7)</blockquote></sub>
-- [**tray-order-lock**](https://github.com/Yusseter/tray-order-lock) — [Note that diagnostic logs are shared by all users](https://github.com/Yusseter/tray-order-lock/commit/18575b0bd7d99a331c9db0258c42624e937296e4)<br>
-  <sub><blockquote>Committed <relative-time datetime="2026-12-14T21:16:41Z">Dec 14, 2026</relative-time> · [<img src="./assets/profile/icons/commit.svg" alt="" height="18" align="texttop">&nbsp;18575b0](https://github.com/Yusseter/tray-order-lock/commit/18575b0bd7d99a331c9db0258c42624e937296e4)</blockquote></sub>
 <!-- recent_commits:end -->
 
 ## Recent releases
