@@ -95,27 +95,27 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="122.79" height="10" fill="#7355dd" />
-    <rect x="532.79" y="58" width="59.77" height="10" fill="#3572A5" />
-    <rect x="592.55" y="58" width="44.65" height="10" fill="#012456" />
-    <rect x="637.20" y="58" width="26.93" height="10" fill="#b07219" />
-    <rect x="664.14" y="58" width="18.84" height="10" fill="#f1e05a" />
+        <rect x="410.00" y="58" width="121.94" height="10" fill="#7355dd" />
+    <rect x="531.94" y="58" width="59.40" height="10" fill="#3572A5" />
+    <rect x="591.33" y="58" width="44.34" height="10" fill="#012456" />
+    <rect x="635.68" y="58" width="26.75" height="10" fill="#b07219" />
+    <rect x="662.42" y="58" width="19.02" height="10" fill="#f1e05a" />
     </g>
 
     
     <circle cx="416" cy="84" r="4" fill="#7355dd" />
     <text class="primary" x="428" y="88">C#</text>
-    <text class="secondary" x="740" y="88" text-anchor="end">37.2%</text>
+    <text class="secondary" x="740" y="88" text-anchor="end">37.0%</text>
     <circle cx="416" cy="106" r="4" fill="#3572A5" />
     <text class="primary" x="428" y="110">Python</text>
-    <text class="secondary" x="740" y="110" text-anchor="end">18.1%</text>
+    <text class="secondary" x="740" y="110" text-anchor="end">18.0%</text>
     <circle cx="416" cy="128" r="4" fill="#012456" />
     <text class="primary" x="428" y="132">PowerShell</text>
-    <text class="secondary" x="740" y="132" text-anchor="end">13.5%</text>
+    <text class="secondary" x="740" y="132" text-anchor="end">13.4%</text>
     <circle cx="416" cy="150" r="4" fill="#b07219" />
     <text class="primary" x="428" y="154">Java</text>
-    <text class="secondary" x="740" y="154" text-anchor="end">8.2%</text>
+    <text class="secondary" x="740" y="154" text-anchor="end">8.1%</text>
     <circle cx="416" cy="172" r="4" fill="#f1e05a" />
     <text class="primary" x="428" y="176">JavaScript</text>
-    <text class="secondary" x="740" y="176" text-anchor="end">5.7%</text>
+    <text class="secondary" x="740" y="176" text-anchor="end">5.8%</text>
 </svg>
