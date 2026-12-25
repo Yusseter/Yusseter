@@ -95,26 +95,26 @@
     <rect class="bar-background" x="20" y="268" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="20.00" y="268" width="120.23" height="10" fill="#7355dd" />
-    <rect x="140.23" y="268" width="61.00" height="10" fill="#3572A5" />
-    <rect x="201.23" y="268" width="45.81" height="10" fill="#012456" />
-    <rect x="247.04" y="268" width="26.37" height="10" fill="#b07219" />
-    <rect x="273.41" y="268" width="18.77" height="10" fill="#f1e05a" />
+        <rect x="20.00" y="268" width="119.44" height="10" fill="#7355dd" />
+    <rect x="139.44" y="268" width="60.60" height="10" fill="#3572A5" />
+    <rect x="200.03" y="268" width="47.68" height="10" fill="#012456" />
+    <rect x="247.71" y="268" width="26.20" height="10" fill="#b07219" />
+    <rect x="273.91" y="268" width="18.66" height="10" fill="#f1e05a" />
     </g>
 
     
     <circle cx="26" cy="294" r="4" fill="#7355dd" />
     <text class="primary" x="38" y="298">C#</text>
-    <text class="secondary" x="350" y="298" text-anchor="end">36.4%</text>
+    <text class="secondary" x="350" y="298" text-anchor="end">36.2%</text>
     <circle cx="26" cy="316" r="4" fill="#3572A5" />
     <text class="primary" x="38" y="320">Python</text>
-    <text class="secondary" x="350" y="320" text-anchor="end">18.5%</text>
+    <text class="secondary" x="350" y="320" text-anchor="end">18.4%</text>
     <circle cx="26" cy="338" r="4" fill="#012456" />
     <text class="primary" x="38" y="342">PowerShell</text>
-    <text class="secondary" x="350" y="342" text-anchor="end">13.9%</text>
+    <text class="secondary" x="350" y="342" text-anchor="end">14.4%</text>
     <circle cx="26" cy="360" r="4" fill="#b07219" />
     <text class="primary" x="38" y="364">Java</text>
-    <text class="secondary" x="350" y="364" text-anchor="end">8.0%</text>
+    <text class="secondary" x="350" y="364" text-anchor="end">7.9%</text>
     <circle cx="26" cy="382" r="4" fill="#f1e05a" />
     <text class="primary" x="38" y="386">JavaScript</text>
     <text class="secondary" x="350" y="386" text-anchor="end">5.7%</text>
