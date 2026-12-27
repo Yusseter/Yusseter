@@ -23,9 +23,9 @@
 
     <g clip-path="url(#bar-clip)">
         <rect x="0.00" y="0" width="119.31" height="10" fill="#7355dd" />
-        <rect x="119.31" y="0" width="60.81" height="10" fill="#3572a5" />
-        <rect x="180.12" y="0" width="47.62" height="10" fill="#012456" />
-        <rect x="227.75" y="0" width="26.17" height="10" fill="#b07219" />
-        <rect x="253.92" y="0" width="18.64" height="10" fill="#f1e05a" />
+        <rect x="119.31" y="0" width="60.80" height="10" fill="#3572a5" />
+        <rect x="180.11" y="0" width="47.63" height="10" fill="#012456" />
+        <rect x="227.74" y="0" width="26.17" height="10" fill="#b07219" />
+        <rect x="253.91" y="0" width="18.64" height="10" fill="#f1e05a" />
     </g>
 </svg>
