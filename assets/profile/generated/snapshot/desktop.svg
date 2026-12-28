@@ -95,20 +95,20 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="119.31" height="10" fill="#7355dd" />
-    <rect x="529.31" y="58" width="60.80" height="10" fill="#3572A5" />
-    <rect x="590.11" y="58" width="47.63" height="10" fill="#012456" />
-    <rect x="637.74" y="58" width="26.17" height="10" fill="#b07219" />
-    <rect x="663.91" y="58" width="18.64" height="10" fill="#f1e05a" />
+        <rect x="410.00" y="58" width="119.26" height="10" fill="#7355dd" />
+    <rect x="529.26" y="58" width="60.92" height="10" fill="#3572A5" />
+    <rect x="590.18" y="58" width="47.61" height="10" fill="#012456" />
+    <rect x="637.78" y="58" width="26.16" height="10" fill="#b07219" />
+    <rect x="663.95" y="58" width="18.63" height="10" fill="#f1e05a" />
     </g>
 
     
     <circle cx="416" cy="84" r="4" fill="#7355dd" />
     <text class="primary" x="428" y="88">C#</text>
-    <text class="secondary" x="740" y="88" text-anchor="end">36.2%</text>
+    <text class="secondary" x="740" y="88" text-anchor="end">36.1%</text>
     <circle cx="416" cy="106" r="4" fill="#3572A5" />
     <text class="primary" x="428" y="110">Python</text>
-    <text class="secondary" x="740" y="110" text-anchor="end">18.4%</text>
+    <text class="secondary" x="740" y="110" text-anchor="end">18.5%</text>
     <circle cx="416" cy="128" r="4" fill="#012456" />
     <text class="primary" x="428" y="132">PowerShell</text>
     <text class="secondary" x="740" y="132" text-anchor="end">14.4%</text>
