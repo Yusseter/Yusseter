@@ -83,7 +83,7 @@
         <text class="secondary" x="0" y="30" text-anchor="middle">Total stars</text>
     </g>
     <g transform="translate(275 115)">
-        <text class="value" x="0" y="0" text-anchor="middle">70</text>
+        <text class="value" x="0" y="0" text-anchor="middle">72</text>
         <text class="secondary" x="0" y="30" text-anchor="middle">Total releases</text>
     </g>
 
@@ -95,23 +95,23 @@
     <rect class="bar-background" x="20" y="268" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="20.00" y="268" width="118.74" height="10" fill="#7355dd" />
-    <rect x="138.74" y="268" width="61.12" height="10" fill="#3572A5" />
-    <rect x="199.87" y="268" width="48.36" height="10" fill="#012456" />
-    <rect x="248.23" y="268" width="26.05" height="10" fill="#b07219" />
-    <rect x="274.27" y="268" width="18.55" height="10" fill="#f1e05a" />
+        <rect x="20.00" y="268" width="118.12" height="10" fill="#7355dd" />
+    <rect x="138.12" y="268" width="61.02" height="10" fill="#3572A5" />
+    <rect x="199.14" y="268" width="48.75" height="10" fill="#012456" />
+    <rect x="247.89" y="268" width="25.91" height="10" fill="#b07219" />
+    <rect x="273.80" y="268" width="18.46" height="10" fill="#f1e05a" />
     </g>
 
     
     <circle cx="26" cy="294" r="4" fill="#7355dd" />
     <text class="primary" x="38" y="298">C#</text>
-    <text class="secondary" x="350" y="298" text-anchor="end">36.0%</text>
+    <text class="secondary" x="350" y="298" text-anchor="end">35.8%</text>
     <circle cx="26" cy="316" r="4" fill="#3572A5" />
     <text class="primary" x="38" y="320">Python</text>
     <text class="secondary" x="350" y="320" text-anchor="end">18.5%</text>
     <circle cx="26" cy="338" r="4" fill="#012456" />
     <text class="primary" x="38" y="342">PowerShell</text>
-    <text class="secondary" x="350" y="342" text-anchor="end">14.7%</text>
+    <text class="secondary" x="350" y="342" text-anchor="end">14.8%</text>
     <circle cx="26" cy="360" r="4" fill="#b07219" />
     <text class="primary" x="38" y="364">Java</text>
     <text class="secondary" x="350" y="364" text-anchor="end">7.9%</text>
