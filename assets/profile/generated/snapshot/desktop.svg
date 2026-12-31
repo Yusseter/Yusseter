@@ -83,7 +83,7 @@
         <text class="secondary" x="0" y="30" text-anchor="middle">Total stars</text>
     </g>
     <g transform="translate(275 115)">
-        <text class="value" x="0" y="0" text-anchor="middle">72</text>
+        <text class="value" x="0" y="0" text-anchor="middle">74</text>
         <text class="secondary" x="0" y="30" text-anchor="middle">Total releases</text>
     </g>
 
@@ -95,26 +95,26 @@
     <rect class="bar-background" x="410" y="58" width="330" height="10" rx="5" />
 
     <g clip-path="url(#language-bar-clip)">
-        <rect x="410.00" y="58" width="118.12" height="10" fill="#7355dd" />
-    <rect x="528.12" y="58" width="61.02" height="10" fill="#3572A5" />
-    <rect x="589.14" y="58" width="48.75" height="10" fill="#012456" />
-    <rect x="637.89" y="58" width="25.91" height="10" fill="#b07219" />
-    <rect x="663.80" y="58" width="18.46" height="10" fill="#f1e05a" />
+        <rect x="410.00" y="58" width="117.90" height="10" fill="#7355dd" />
+    <rect x="527.90" y="58" width="61.52" height="10" fill="#3572A5" />
+    <rect x="589.42" y="58" width="48.66" height="10" fill="#012456" />
+    <rect x="638.08" y="58" width="25.86" height="10" fill="#b07219" />
+    <rect x="663.94" y="58" width="18.42" height="10" fill="#f1e05a" />
     </g>
 
     
     <circle cx="416" cy="84" r="4" fill="#7355dd" />
     <text class="primary" x="428" y="88">C#</text>
-    <text class="secondary" x="740" y="88" text-anchor="end">35.8%</text>
+    <text class="secondary" x="740" y="88" text-anchor="end">35.7%</text>
     <circle cx="416" cy="106" r="4" fill="#3572A5" />
     <text class="primary" x="428" y="110">Python</text>
-    <text class="secondary" x="740" y="110" text-anchor="end">18.5%</text>
+    <text class="secondary" x="740" y="110" text-anchor="end">18.6%</text>
     <circle cx="416" cy="128" r="4" fill="#012456" />
     <text class="primary" x="428" y="132">PowerShell</text>
-    <text class="secondary" x="740" y="132" text-anchor="end">14.8%</text>
+    <text class="secondary" x="740" y="132" text-anchor="end">14.7%</text>
     <circle cx="416" cy="150" r="4" fill="#b07219" />
     <text class="primary" x="428" y="154">Java</text>
-    <text class="secondary" x="740" y="154" text-anchor="end">7.9%</text>
+    <text class="secondary" x="740" y="154" text-anchor="end">7.8%</text>
     <circle cx="416" cy="172" r="4" fill="#f1e05a" />
     <text class="primary" x="428" y="176">JavaScript</text>
     <text class="secondary" x="740" y="176" text-anchor="end">5.6%</text>
